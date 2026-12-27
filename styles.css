@@ -141,3 +141,14 @@
     letter-spacing:-1.5px !important;
   }
 }
+
+
+/* Small final adjustment: move only the mobile menu button 10px lower.
+   Heading size and layout remain unchanged. */
+@media screen and (max-width:650px){
+  header .hamb{
+    top:calc(50% + 28px) !important;
+    right:12px !important;
+    transform:translateY(-50%) !important;
+  }
+}
